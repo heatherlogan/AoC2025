@@ -1,0 +1,15 @@
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.exe
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\Resources\day1.txt
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.AssemblyInfoInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.AssemblyInfo.cs
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.csproj.CoreCompileInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\refint\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.pdb
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.deps.json
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.runtimeconfig.json
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.pdb
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.genruntimeconfig.cache
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\ref\AdventOfCode.dll
