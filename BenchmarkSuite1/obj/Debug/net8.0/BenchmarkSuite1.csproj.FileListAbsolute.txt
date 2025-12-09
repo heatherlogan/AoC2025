@@ -1,0 +1,6 @@
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.csproj.AssemblyReference.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.AssemblyInfoInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.AssemblyInfo.cs
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.csproj.CoreCompileInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\obj\Debug\net8.0\BenchmarkSuite1.sourcelink.json

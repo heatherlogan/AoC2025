@@ -1,0 +1,15 @@
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\Resources\day1.txt
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\AdventOfCode.exe
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\AdventOfCode.deps.json
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\AdventOfCode.runtimeconfig.json
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\bin\Release\net8.0\AdventOfCode.pdb
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.AssemblyInfoInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.AssemblyInfo.cs
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.csproj.CoreCompileInputs.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\refint\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.pdb
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\AdventOfCode.genruntimeconfig.cache
+C:\Users\hlogan\source\repos\AdventOfCode\BenchmarkSuite1\bin\Release\net8.0\BenchmarkSuite1-DefaultJob-1\obj\AdventOfCode\release\ref\AdventOfCode.dll

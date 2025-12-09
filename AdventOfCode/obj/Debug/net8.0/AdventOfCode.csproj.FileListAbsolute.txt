@@ -13,3 +13,4 @@ C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOf
 C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\bin\Debug\net8.0\AdventOfCode.pdb
 C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.genruntimeconfig.cache
 C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\ref\AdventOfCode.dll
+C:\Users\hlogan\source\repos\AdventOfCode\AdventOfCode\obj\Debug\net8.0\AdventOfCode.sourcelink.json
